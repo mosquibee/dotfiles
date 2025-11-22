@@ -21,6 +21,10 @@ bindkey '5~' kill-word
 bindkey "^[[1;5C" forward-word
 bindkey "^[[1;5D" backward-word
 
+# Home and end keys on Linux (press Ctrl+V before key to grab keycode)
+bindkey '^[[H' beginning-of-line
+bindkey '^[[F' end-of-line
+
 # Prompt
 PS1="$ "
 

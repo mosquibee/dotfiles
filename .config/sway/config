@@ -96,6 +96,8 @@ exec swayidle -w \
 #
     # Start the browser
     bindsym $mod+b exec firefox
+    # File manager
+    bindsym $mod+m exec thunar
 
 #
 # Moving around:
